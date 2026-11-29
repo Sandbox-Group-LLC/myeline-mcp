@@ -14,6 +14,8 @@ assistant at once.
 
 **Website:** https://myeline.si · **Docs:** https://workspace.myeline.si/docs
 
+> **Myeline is a commercial product, not free software.** These connector files are open source under the MIT license and free to use. The Myeline service is not: it runs on Myeline's plans, a free tier and paid plans, under the [Terms of Service](https://myeline.si/tos).
+
 ## Connect any MCP client
 
 - **Claude** — Settings → Connectors → Add custom connector → the endpoint above
@@ -65,3 +67,7 @@ OpenCode detects the OAuth challenge on first use; sign in with your Myeline
 account (create one free at [workspace.myeline.si](https://workspace.myeline.si))
 and approve once. Your agent can then search your approved facts before
 answering and stage new memories for your review.
+
+## License
+
+The files in this repository are MIT licensed, by Sandbox Group LLC. That covers these connector files only: Myeline itself is a commercial product (see the notice at the top) and is governed by the [Terms of Service](https://myeline.si/tos).
